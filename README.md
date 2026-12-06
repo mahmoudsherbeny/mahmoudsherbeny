@@ -72,5 +72,5 @@ The [DBAdmin](https://github.com/mahmoudsherbeny/DBAdmin) repo on my account is 
 Graduation project: AI-based plant disease detection (grade: Excellent)
 
 <div align="center">
-<sub>Open to Oracle DBA roles in Egypt and the Gulf · mahmoudsherbeny.dba@gmail.com</sub>
+<sub>Open to Oracle DBA roles · mahmoudsherbeny.dba@gmail.com</sub>
 </div>

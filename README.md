@@ -60,10 +60,6 @@ I'm working toward my first Oracle DBA role. Everything I know about Oracle I've
 - Oracle Database Administration Workshop I & II
 - Oracle EBS 12.1 administration and functional training
 
-## Study material
-
-The [DBAdmin](https://github.com/mahmoudsherbeny/DBAdmin) repo on my account is a fork of [icyb3r-code/DBAdmin](https://github.com/icyb3r-code/DBAdmin), a collection of database lab manuals I study from. The credit for those manuals is his, not mine.
-
 ## Education
 
 **B.Sc. Computer Science, 2024** · Higher Institute of Computer Science in Obour

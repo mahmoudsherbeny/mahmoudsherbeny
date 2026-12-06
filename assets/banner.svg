@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 420" width="1600" height="420" role="img" aria-label="Mahmoud Sherbeny, Computer Science graduate 2024, Junior Oracle DBA">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A1A2B"/>
+      <stop offset="1" stop-color="#122C46"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="420" fill="url(#bg)"/>
+  <circle cx="1430" cy="190" r="330" fill="none" stroke="#1A3A5C" stroke-width="3"/>
+  <circle cx="1430" cy="190" r="228" fill="none" stroke="#16324F" stroke-width="2"/>
+  <rect x="0" y="0" width="12" height="420" fill="#C74634"/>
+  <rect x="0" y="414" width="1600" height="6" fill="#C74634"/>
+  <text x="90" y="178" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="#FFFFFF">Mahmoud Sherbeny</text>
+  <text x="90" y="248" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" fill="#A9BED6">Computer Science graduate (2024)  &#183;  Junior Oracle DBA</text>
+  <text x="90" y="308" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" fill="#7E96B0">Oracle 19c / 12c  &#183;  RAC  &#183;  Data Guard  &#183;  RMAN  &#183;  ASM</text>
+</svg>

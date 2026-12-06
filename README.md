@@ -1,8 +1,6 @@
 <div align="center">
 
-# Mahmoud Sherbeny
-
-**Computer Science graduate (2024) · Junior Oracle DBA**
+<img src="assets/banner.svg" alt="Mahmoud Sherbeny, Computer Science graduate (2024), Junior Oracle DBA" width="100%">
 
 Self-directed Oracle lab work · Sharqia, Egypt
 

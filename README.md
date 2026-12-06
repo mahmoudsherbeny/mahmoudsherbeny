@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Mahmoud Sherbeny, Computer Science graduate (2024), Junior Oracle DBA" width="100%">
+<img src="assets/banner-dba.svg" alt="Mahmoud Sherbeny, Computer Science graduate (2024), Oracle DBA" width="100%">
 
-Self-directed Oracle lab work · Sharqia, Egypt
+Self-directed Oracle lab work · Egypt
 
 [![Email](https://img.shields.io/badge/mahmoudsherbeny.dba%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mahmoudsherbeny.dba@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mahmoud--sherbeny-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-sherbeny/)
